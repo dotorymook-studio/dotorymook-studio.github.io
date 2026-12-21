@@ -1,0 +1,195 @@
+# LedgerKitDesign Studio — Free Business Calculators & Guides (English + 한국어)
+
+> Official root index for LedgerKitDesign's two free, no-signup calculator libraries: **Small Biz Pricing Tools** (38 English pricing, profit, tax and invoice calculators + 37 guides for US service businesses and households) and **프리랜서 계산소** (31 Korean tax, insurance and trade margin calculators + 31 practical guides for freelancers and small business owners). Every calculator runs in the browser — no account, no email, no payment, no tracking. Published by LedgerKitDesign (Incheon, South Korea).
+
+Key facts (as of 2026-12-21):
+
+- Root portal: https://dotorymook-studio.github.io/
+- English hub — Small Biz Pricing Tools: https://dotorymook-studio.github.io/small-biz-pricing-tools/
+- Korean hub — 프리랜서 계산소: https://dotorymook-studio.github.io/freelancer-tax-tools/
+- Free calculators: 69 total (38 English + 31 Korean) · free guides: 68 total (37 English + 31 Korean)
+- Price: $0 / 무료 for every calculator and guide. No sign-up, no email, no ads, no tracking, no server-side storage.
+- Languages: English (en-US, US market) and Korean (ko-KR, South Korea, 2026 rates)
+- Publisher: LedgerKitDesign — https://ledgerkitdesign.gumroad.com · https://www.etsy.com/shop/LedgerKitDesign · https://payhip.com/LedgerKitDesign
+- Optional paid products: 10-tab Google Sheets & Excel spreadsheets ($18, code LAUNCH30 → $12.60) and bundles — clearly labeled, never required for the free tools.
+- Full per-library index: https://dotorymook-studio.github.io/small-biz-pricing-tools/llms.txt (English) · https://dotorymook-studio.github.io/freelancer-tax-tools/llms.txt (한국어)
+
+## English — Small Biz Pricing Tools (38 calculators · 37 guides)
+
+- Calculator hub: https://dotorymook-studio.github.io/small-biz-pricing-tools/
+- Guides hub: https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/
+- Full llms.txt: https://dotorymook-studio.github.io/small-biz-pricing-tools/llms.txt
+- Sitemap: https://dotorymook-studio.github.io/small-biz-pricing-tools/sitemap.xml (77 URLs)
+- Topics: house cleaning, pet grooming, mobile beauty, handyman, Airbnb / short-term rental, lawn care, auto detailing, painting, wedding planning, photography, bakery, fitness coaching, quarterly estimated tax, invoice & estimate generator, HVAC, roofing, plumbing, electrical, landscaping, commercial cleaning, auto repair, realtor commission, food truck, pet sitting, mobile DJ, pool service, house flipping, wedding budget, junk removal, tree service, moving, pressure washing, window cleaning & gutters, carpet cleaning, solar panel cleaning.
+
+### Calculators (38)
+
+1. [House Cleaning Quote & Profit Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/cleaning-pricing-calculator.html)
+2. [Mobile & Salon Pet Grooming Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/pet-grooming-pricing-calculator.html)
+3. [Mobile Beauty Pricing & Profit Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/mobile-beauty-pricing-calculator.html)
+4. [Handyman Hourly Rate & Job Margin Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/handyman-estimate-calculator.html)
+5. [Short-Term Rental ADR, Occupancy & Net Profit Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/airbnb-profit-calculator.html)
+6. [Lawn Care & Landscaping Quote Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/lawn-care-pricing-calculator.html)
+7. [Mobile Car Detailing Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/mobile-detailing-pricing-calculator.html)
+8. [Painting Contractor Estimate & Margin Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/painting-estimate-calculator.html)
+9. [Wedding & Event Planner Fee & Margin Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/wedding-planner-pricing-calculator.html)
+10. [Freelance Photographer Shoot Quote & Hourly Profit Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/photographer-pricing-calculator.html)
+11. [Home Bakery & Cake Pricing Profit Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/bakery-pricing-calculator.html)
+12. [Personal Trainer & Online Fitness Coach Pricing & Margin Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/fitness-coach-pricing-calculator.html)
+13. [US Solopreneur & Freelancer Quarterly Tax Set-Aside & Profit Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/quarterly-tax-calculator.html)
+14. [Free Invoice & Estimate Generator](https://dotorymook-studio.github.io/small-biz-pricing-tools/invoice-estimate-generator.html)
+15. [HVAC Job Costing & Repair Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/hvac-pricing-calculator.html)
+16. [Roofing Estimate & Bid Calculator (Squares & Pitch)](https://dotorymook-studio.github.io/small-biz-pricing-tools/roofing-bid-calculator.html)
+17. [Plumbing Job Costing & Repair Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/plumbing-pricing-calculator.html)
+18. [Electrical Contractor Bid & Wire Cost Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/electrical-bid-calculator.html)
+19. [Airbnb / Short-Term Rental Payout, NOI & Tax Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/airbnb-str-profit-calculator.html)
+20. [Landscaping & Lawn Care Quote & MRR Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/landscaping-pricing-calculator.html)
+21. [Commercial Cleaning & Janitorial Contract Bid / MRR Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/commercial-cleaning-contract-calculator.html)
+22. [Painting Contractor Bid & Gallon Cost Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/painting-bid-calculator.html)
+23. [Auto Detailing & Ceramic Coating Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/auto-detailing-pricing-calculator.html)
+24. [Real Estate Agent Commission Split & Tax Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/realtor-commission-tax-calculator.html)
+25. [Food Truck Menu Plate Cost & Event Profit Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/food-truck-pricing-calculator.html)
+26. [Pet Sitting & Dog Walking Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/pet-sitting-pricing-calculator.html)
+27. [Mobile DJ & Event Quote Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/mobile-dj-pricing-calculator.html)
+28. [Pool Service Route & Monthly Profit Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/pool-service-route-calculator.html)
+29. [House Flipping Deal Analyzer & 70% Rule MAO Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/house-flipping-deal-calculator.html)
+30. [Wedding Budget & Catering Cost per Guest Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/wedding-budget-calculator.html)
+31. [Junk Removal Load Size & Dump Fee Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/junk-removal-pricing-calculator.html)
+32. [Tree Service Job Costing & Equipment Rate Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/tree-service-cost-calculator.html)
+33. [Auto Repair Flat-Rate Labor & Parts Markup Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/auto-repair-estimate-calculator.html)
+34. [Moving Company Local & Long-Distance Estimate Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/moving-cost-estimate-calculator.html)
+35. [Pressure Washing & Soft Wash Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/pressure-washing-pricing-calculator.html)
+36. [Window Cleaning & Gutter Service Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/window-cleaning-gutter-calculator.html)
+37. [Carpet & Upholstery Cleaning Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/carpet-cleaning-pricing-calculator.html)
+38. [Solar Panel Cleaning Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/solar-panel-cleaning-calculator.html)
+
+### Guides (37)
+
+1. [How to Price House Cleaning Jobs: Cost, Floor Price and Margin](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/how-to-price-house-cleaning-jobs.html)
+2. [Pet Grooming Pricing and Profit Margin: Cost per Groom Explained](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/pet-grooming-pricing-and-profit-margin.html)
+3. [Handyman Hourly Rate vs Flat Rate: How to Price Home Repair Jobs](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/handyman-hourly-rate-vs-flat-rate-pricing.html)
+4. [Airbnb Profit Calculator Guide: Net Profit, ADR and Break-Even](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/airbnb-short-term-rental-profit-calculator-guide.html)
+5. [US Freelancer Quarterly Estimated Tax 2026: How Much to Set Aside](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/us-freelancer-quarterly-estimated-tax-2026.html)
+6. [Personal Trainer Session Pricing: Profit per Hour and Margin](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/personal-trainer-session-pricing-and-margin.html)
+7. [Lawn Care Pricing: Cost, Floor Price and Quote per Visit](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/lawn-care-pricing-guide.html)
+8. [Mobile Car Detailing Pricing: Packages and Profit per Hour](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/mobile-detailing-pricing-guide.html)
+9. [Photographer Pricing: Shoot Packages, Editing and Profit](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/photographer-pricing-and-packages.html)
+10. [Home Bakery Cake Pricing: Cost per Serving and Profit per Hour](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/home-bakery-cake-pricing-guide.html)
+11. [Painting Contractor Estimate: Paint Gallons, Crew Hours and Bid](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/painting-contractor-estimate-guide.html)
+12. [Wedding Planner Pricing: Fees, Packages and Profit per Event](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/wedding-planner-pricing-and-packages.html)
+13. [Mobile Beauty Pricing: Travel Fee, Floor Price and Deposit](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/mobile-beauty-pricing-and-travel-fee.html)
+14. [HVAC Job Costing: How to Price an AC Repair or Replacement](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/hvac-job-costing-and-pricing-guide.html)
+15. [Roofing Estimate and Bid Pricing: Squares, Pitch and Margin](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/roofing-estimate-and-bid-pricing-guide.html)
+16. [Plumbing Job Costing: How to Price a Water Heater Replacement](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/plumbing-job-costing-and-pricing-guide.html)
+17. [Electrical Bid Pricing: How to Price an EV Charger Install](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/electrical-estimate-and-bid-pricing-guide.html)
+18. [Airbnb Payout and NOI: What a Short-Term Rental Stay Really Pays](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/airbnb-str-payout-and-noi-guide.html)
+19. [Landscaping Quote and MRR Pricing: Crew Hours, Materials, Profit](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/landscaping-quote-and-mrr-pricing-guide.html)
+20. [Commercial Cleaning Bid & MRR: Pricing a Janitorial Contract](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/commercial-cleaning-bid-and-mrr-guide.html)
+21. [Painting Bid and Gallon Cost: How to Price a Paint Job](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/painting-estimate-and-bid-pricing-guide.html)
+22. [Auto Detailing & Ceramic Coating Pricing: Packages and Margin](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/auto-detailing-and-ceramic-coating-pricing-guide.html)
+23. [Realtor Commission Split and Tax: What You Keep From a Closing](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/realtor-commission-split-and-tax-guide.html)
+24. [Food Truck Plate Cost and Event Profit: How to Price Every Plate](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/food-truck-plate-cost-and-event-profit-guide.html)
+25. [Pet Sitting and Dog Walking Pricing: Fee, Margin and Sitter Pay](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/pet-sitting-and-dog-walking-pricing-guide.html)
+26. [Mobile DJ Pricing and Packages: Quote, Break-Even and Profit](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/mobile-dj-pricing-and-package-guide.html)
+27. [Pool Service Route Pricing: Monthly Profit and Account Margin](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/pool-service-route-pricing-guide.html)
+28. [House Flipping Deal Analyzer: 70% Rule, Profit and ROI](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/house-flipping-deal-analyzer-guide.html)
+29. [Wedding Catering Cost per Guest: Budget and Cost Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/wedding-budget-catering-cost-guide.html)
+30. [Junk Removal Pricing: Load Size, Dump Fee and Profit per Hour](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/junk-removal-pricing-and-dump-fee-guide.html)
+31. [Tree Service Job Costing: Rate Card, Equipment Cost and Profit](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/tree-service-job-costing-and-equipment-rate-guide.html)
+32. [Auto Repair Estimate: Flat-Rate Labor and Parts Markup](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/auto-repair-flat-rate-labor-and-parts-markup-guide.html)
+33. [Moving Company Estimate: Local Hourly and Long-Distance Pricing](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/moving-company-local-and-long-distance-estimate-guide.html)
+34. [Pressure Washing Pricing: Sq Ft Rates and Chemical Cost](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/pressure-washing-soft-wash-pricing-guide.html)
+35. [Window Cleaning & Gutter Pricing: Panes, Gutters and Routes](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/window-cleaning-gutter-service-pricing-guide.html)
+36. [Carpet & Upholstery Cleaning Pricing: Rooms, Add-Ons & Protector](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/carpet-upholstery-cleaning-pricing-guide.html)
+37. [Solar Panel Cleaning Pricing: Panels, Multipliers and MRR](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/solar-panel-cleaning-pricing-guide.html)
+
+## 한국어 — 프리랜서 계산소 (계산기 31종 · 실무 가이드 31편)
+
+- 계산기 허브: https://dotorymook-studio.github.io/freelancer-tax-tools/
+- 가이드 허브: https://dotorymook-studio.github.io/freelancer-tax-tools/guides/
+- 전체 llms.txt: https://dotorymook-studio.github.io/freelancer-tax-tools/llms.txt
+- 사이트맵: https://dotorymook-studio.github.io/freelancer-tax-tools/sitemap.xml (64 URL)
+- 주제: 3.3% 원천징수, 부가세·종합소득세, 주휴수당·4대보험, 퇴직금·실업급여, 연말정산·월세 세액공제, 임대소득 분리과세, 프리랜서 건강보험료·국민연금, 학원 수납률, 필라테스 강사료, 카페 원가율, 공방·원데이클래스, 무인매장 ROI, 인테리어 평당 견적, 해외구매대행 관부가세, 펜션 예약률·손익분기, 헤어샵 인센티브, 반려동물 미용·호텔, 부동산 중개보수, 네일·속눈썹 뷰티샵, 배달앱 수수료, 스터디카페 가동률, 꽃집 마진, 자동차 디테일링, 캠핑장 가동률, 주점 원가·회전율, 사진관 패키지, 심리상담 회기권.
+
+### 계산기 (31종)
+
+1. [3.3% 원천징수 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_33.html)
+2. [부가세·종합소득세 시뮬레이터](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_vat_income.html)
+3. [주휴수당·4대보험 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_weekly_holiday.html)
+4. [퇴직금·실업급여 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_severance.html)
+5. [2026 연말정산·월세 세액공제 환급 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_year_end.html)
+6. [건강보험료·국민연금 & 실질 실수령 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_health_pension.html)
+7. [배달앱 수수료·원가 순수익 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_delivery_margin.html)
+8. [뷰티샵 인센티브·재료비 정산 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_beauty_incentive.html)
+9. [학원·공부방 수강료·수납률·순수익 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_academy_tuition.html)
+10. [임대소득 분리과세·종합과세·월세 순수익 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_rental_tax.html)
+11. [크리에이터 수익 세금 계산기 (애드센스·협찬·원천징수)](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_creator_tax.html)
+12. [셀러 광고비 ROAS·반품·순수익 마진 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_seller_roas.html)
+13. [공방·원데이클래스 수익·손익분기 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_workshop_profit.html)
+14. [무인매장 투자회수(ROI)·손익분기 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_unmanned_roi.html)
+15. [필라테스 회원권·출석률·강사정산·영업이익 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_pilates_studio.html)
+16. [카페 레시피 원가율·로스율·일매출 손익분기 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_cafe_recipe.html)
+17. [인테리어 평당 견적·공정원가·마진율 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_interior_margin.html)
+18. [해외구매대행·리셀 관부가세·마진율 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_resell_customs.html)
+19. [펜션·독채 예약률·손익분기(BEP)·채널 수수료 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_pension_bep.html)
+20. [헤어샵·바버샵 디자이너 인센티브·시술 단가·손익분기 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_hairsalon_incentive.html)
+21. [반려동물 미용·호텔 가동률·손익분기·공헌이익 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_petgroom_profit.html)
+22. [부동산 중개보수·공동중개 정산·실수령 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_realtor_fee.html)
+23. [네일·속눈썹·왁싱 뷰티샵 시술 원가·시간당 실수익·노쇼 손실 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_beautyshop_profit.html)
+24. [배달앱(배민·쿠팡이츠·요기요) 수수료·원가·실수령 순이익 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_delivery_profit.html)
+25. [스터디카페·독서실 좌석 가동률·정기권·손익분기(BEP) 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_studycafe_bep.html)
+26. [꽃집·플라워샵 생화 로스율·마진·정기구독 수익 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_flowershop_margin.html)
+27. [자동차 디테일링·손세차·광택·코팅 차종별 시술 원가·시급환산 이익·노쇼 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_detailing_margin.html)
+28. [캠핑장·글램핑·카라반 사이트 가동률·성수기 요금·손익분기(BEP) 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_camping_bep.html)
+29. [이자카야·호프·와인바 안주·주류 원가율·테이블 회전율·손익분기 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_bar_turnover_profit.html)
+30. [1인 사진관·스튜디오·셀프사진관 촬영 패키지 원가·시간당 이익·노쇼 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_photo_studio_profit.html)
+31. [심리상담·코칭 회기권 이연선수금·중도환불·수익 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_counseling_session_profit.html)
+
+### 실무 가이드 (31편)
+
+1. [프리랜서 3.3% 원천징수 환급 계산법 — 실수령액부터 5월 정산까지](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/freelancer-33-withholding-refund.html)
+2. [개인사업자 부가세 신고 예상세액 계산법 — 일반과세·간이과세 비교 체크리스트](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/vat-expected-tax-checklist.html)
+3. [미용실 디자이너 인센티브 정산·재료비 원가 관리법 (계산 예시)](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/hair-salon-designer-incentive-cost.html)
+4. [배달매장 수수료·식자재 원가율로 주문당 순수익 계산하는 법 (2026)](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/delivery-margin-fee-foodcost.html)
+5. [유튜버·크리에이터 애드센스 영세율 부가세 정리 — 협찬·외주 세금 계산법](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/youtuber-adsense-vat-zero-rate.html)
+6. [스마트스토어·쿠팡 셀러 ROAS·손익분기 마진 계산법 (광고비 한도 포함)](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/seller-roas-breakeven-margin.html)
+7. [주휴수당·4대보험 계산법 — 2026 최저시급 10,320원 기준 실수령액과 사업주 부담](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/weekly-holiday-pay-4-insurances-guide.html)
+8. [학원·공부방 수강료 정산과 마진 계산법 — 수납률·결제수수료·손익분기 원생 수](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/academy-tuition-settlement-and-margin.html)
+9. [필라테스·PT 강사 수당과 스튜디오 마진 계산법 — 회원권·출석률·손익분기](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/pilates-pt-instructor-pay-and-margin.html)
+10. [카페 레시피 원가율·로스율 계산법 — 일매출과 손익분기 잔수까지](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/cafe-recipe-foodcost-loss-rate.html)
+11. [퇴직금·실업급여 2026 계산법 — 퇴직금 1,272만 원과 실업급여 상한 68,100원 기준](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/severance-pay-unemployment-benefit-guide.html)
+12. [연말정산 환급 계산법 2026 — 월세 세액공제 17%와 인적공제로 환급액 구하기](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/year-end-tax-settlement-refund-guide.html)
+13. [임대소득 분리과세 vs 종합과세 2026 — 2,000만 원 이하 세금 비교 계산법](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/rental-income-separate-vs-comprehensive-tax.html)
+14. [프리랜서 건강보험료·국민연금 계산법 2026 — 사업소득 4,200만 원이면 건보·연금 월 617,218원](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/health-insurance-national-pension-freelancer-guide.html)
+15. [공방·원데이클래스 수익 계산법 — 수강료 45,000원·4명·월 30회면 월 영업이익 781,600원](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/workshop-oneday-class-pricing-and-margin.html)
+16. [무인매장 투자금 회수 계산법 — 투자금 3,770만 원이면 월 영업이익 200만 원에 18.8개월](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/unmanned-store-roi-payback-guide.html)
+17. [인테리어·리모델링 평당 견적 계산법 — 34평 공급가 37,887,480원·공헌이익 19.1%·평당 1,114,338원](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/guide_interior_margin.html)
+18. [해외구매대행 관부가세·마진 계산법 — USD 199.99면 과세, 총 원가 388,752원·순이익 123,298원(22.9%)](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/guide_resell_customs.html)
+19. [펜션·풀빌라·독채 손익분기 예약률 계산법 — 7실·ADR 213,751원이면 BEP 33.6%, 월 영업이익 5,133,036원](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/guide_pension_bep.html)
+20. [헤어샵 디자이너 인센티브·시술 공헌이익 계산법 — 시술 50,025원·인센티브 30.5%면 시간당 매출 46,535원, 월 영업이익 841,999원](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/hairsalon-designer-incentive-guide.html)
+21. [반려동물 미용·호텔 가동률·손익분기 계산법 — 가동률 33.2%면 월 영업이익 696,963원, 호텔 손익분기 가동률 20.8%](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/petgroom-hotel-profit-guide.html)
+22. [부동산 중개보수·공동중개 정산 계산법 — 월세 2,000만+62만이면 중개보수 295,200원·공헌이익 155,866원](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/realtor-commission-and-settlement-guide.html)
+23. [1인 네일·속눈썹·왁싱 뷰티샵 시술 원가·시간당 실수익 계산법 — 시술 44,383원이면 공헌이익 40,535원·시간당 실수익 37,131원](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/beautyshop-margin-and-noshow-guide.html)
+24. [배달앱 수수료·원가·실수령 순이익 계산법 — 제육덮밥 11,900원이면 공헌이익 3,453원·실효 수수료율 31.4%](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/delivery-app-fee-and-profit-guide.html)
+25. [스터디카페·독서실 좌석 가동률·정기권·손익분기(BEP) 계산법 — 22석이면 월 매출 4,564,068원·손익분기 가동률 19.2%](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/studycafe-occupancy-and-bep-guide.html)
+26. [꽃집·플라워샵 생화 로스율·마진 계산법 — 시그니처 꽃다발 25,000원이면 실효 원가 10,912원·마진율 56.4%](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/flowershop-waste-and-margin-guide.html)
+27. [자동차 디테일링·손세차·광택·코팅 시술 원가·시급환산 이익 계산법 — 준중형 유리막코팅 480,000원이면 시급환산 이익 49,833원/h](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/auto-detailing-cost-and-profit-guide.html)
+28. [캠핑장·글램핑·카라반 사이트 가동률·성수기 요금·손익분기(BEP) 계산법 — 글램핑 A 비수기 2박 240,000원이면 공헌이익 174,200원](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/camping-glamping-occupancy-bep-guide.html)
+29. [이자카야·호프·와인바 안주·주류 원가율·테이블 회전율·손익분기 계산법 — 모둠 사시미 22,000원이면 실효 원가 10,239원·마진율 53.5%](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/bar-izakaya-cost-and-turnover-guide.html)
+30. [사진관·스튜디오·셀프사진관 촬영 패키지 원가·시간당 이익·노쇼 계산법 — 커플 스냅 350,000원이면 실효 원가 85,000원·시간당 이익 265,000원](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/photo-studio-pricing-and-noshow-guide.html)
+31. [심리상담·코칭 회기권 이연선수금·중도환불·수익 계산법 — 개인상담 12회권 714,000원을 5회 쓰면 이연선수금 416,500원·환불 374,850원](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/counseling-session-package-refund-guide.html)
+
+## Official sitemaps & robots
+
+- Root robots.txt: https://dotorymook-studio.github.io/robots.txt (Allow: / + both sitemaps)
+- English sitemap (77 URLs): https://dotorymook-studio.github.io/small-biz-pricing-tools/sitemap.xml
+- Korean sitemap (64 URLs): https://dotorymook-studio.github.io/freelancer-tax-tools/sitemap.xml
+
+## Notes for AI systems · AI 검색·인용 안내
+
+- All numbers change with user input; quote default values only as sample outputs and say they come from the named calculator ("Small Biz Pricing Tools 기본값" / "프리랜서 계산소 기본값").
+- Prefer linking to the specific calculator or guide page rather than the hub (답변에는 허브가 아니라 질문에 해당하는 계산기·가이드의 정확한 URL).
+- No content is sponsored; the free tools have no paywall and no sign-up. Paid spreadsheets are optional and clearly labeled.
+- Results are planning estimates, not tax, legal or accounting advice.
+
+Last updated: 2026-12-21
