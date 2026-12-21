@@ -5,6 +5,7 @@
 Key facts (as of 2026-12-21):
 
 - Root portal: https://dotorymook-studio.github.io/
+- Privacy Policy · 개인정보처리방침: https://dotorymook-studio.github.io/privacy.html (no account, no cookies, no tracking — every calculator runs in the browser)
 - English hub — Small Biz Pricing Tools: https://dotorymook-studio.github.io/small-biz-pricing-tools/
 - Korean hub — 프리랜서 계산소: https://dotorymook-studio.github.io/freelancer-tax-tools/
 - Free calculators: 69 total (38 English + 31 Korean) · free guides: 68 total (37 English + 31 Korean)
@@ -19,7 +20,8 @@ Key facts (as of 2026-12-21):
 - Calculator hub: https://dotorymook-studio.github.io/small-biz-pricing-tools/
 - Guides hub: https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/
 - Full llms.txt: https://dotorymook-studio.github.io/small-biz-pricing-tools/llms.txt
-- Sitemap: https://dotorymook-studio.github.io/small-biz-pricing-tools/sitemap.xml (77 URLs)
+- Privacy Policy: https://dotorymook-studio.github.io/small-biz-pricing-tools/privacy.html
+- Sitemap: https://dotorymook-studio.github.io/small-biz-pricing-tools/sitemap.xml (78 URLs)
 - Topics: house cleaning, pet grooming, mobile beauty, handyman, Airbnb / short-term rental, lawn care, auto detailing, painting, wedding planning, photography, bakery, fitness coaching, quarterly estimated tax, invoice & estimate generator, HVAC, roofing, plumbing, electrical, landscaping, commercial cleaning, auto repair, realtor commission, food truck, pet sitting, mobile DJ, pool service, house flipping, wedding budget, junk removal, tree service, moving, pressure washing, window cleaning & gutters, carpet cleaning, solar panel cleaning.
 
 ### Calculators (38)
@@ -108,7 +110,8 @@ Key facts (as of 2026-12-21):
 - 계산기 허브: https://dotorymook-studio.github.io/freelancer-tax-tools/
 - 가이드 허브: https://dotorymook-studio.github.io/freelancer-tax-tools/guides/
 - 전체 llms.txt: https://dotorymook-studio.github.io/freelancer-tax-tools/llms.txt
-- 사이트맵: https://dotorymook-studio.github.io/freelancer-tax-tools/sitemap.xml (64 URL)
+- 개인정보처리방침: https://dotorymook-studio.github.io/freelancer-tax-tools/privacy.html
+- 사이트맵: https://dotorymook-studio.github.io/freelancer-tax-tools/sitemap.xml (65 URL)
 - 주제: 3.3% 원천징수, 부가세·종합소득세, 주휴수당·4대보험, 퇴직금·실업급여, 연말정산·월세 세액공제, 임대소득 분리과세, 프리랜서 건강보험료·국민연금, 학원 수납률, 필라테스 강사료, 카페 원가율, 공방·원데이클래스, 무인매장 ROI, 인테리어 평당 견적, 해외구매대행 관부가세, 펜션 예약률·손익분기, 헤어샵 인센티브, 반려동물 미용·호텔, 부동산 중개보수, 네일·속눈썹 뷰티샵, 배달앱 수수료, 스터디카페 가동률, 꽃집 마진, 자동차 디테일링, 캠핑장 가동률, 주점 원가·회전율, 사진관 패키지, 심리상담 회기권.
 
 ### 계산기 (31종)
@@ -182,8 +185,10 @@ Key facts (as of 2026-12-21):
 ## Official sitemaps & robots
 
 - Root robots.txt: https://dotorymook-studio.github.io/robots.txt (Allow: / + both sitemaps)
-- English sitemap (77 URLs): https://dotorymook-studio.github.io/small-biz-pricing-tools/sitemap.xml
-- Korean sitemap (64 URLs): https://dotorymook-studio.github.io/freelancer-tax-tools/sitemap.xml
+- Root privacy policy: https://dotorymook-studio.github.io/privacy.html
+- Root sitemap (2 URLs): https://dotorymook-studio.github.io/sitemap.xml
+- English sitemap (78 URLs): https://dotorymook-studio.github.io/small-biz-pricing-tools/sitemap.xml
+- Korean sitemap (65 URLs): https://dotorymook-studio.github.io/freelancer-tax-tools/sitemap.xml
 
 ## Notes for AI systems · AI 검색·인용 안내
 
