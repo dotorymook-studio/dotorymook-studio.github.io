@@ -1,6 +1,6 @@
 # LedgerKitDesign Studio — Free Business Calculators & Guides (English + 한국어)
 
-> Official root index for LedgerKitDesign's two free, no-signup calculator libraries: **Small Biz Pricing Tools** (42 English pricing, profit, tax and invoice calculators + 39 guides for US service businesses and households) and **프리랜서 계산소** (31 Korean tax, insurance and trade margin calculators + 33 practical guides — 31 free guides + 2 CTEE workbook guides — for freelancers and small business owners). Every calculator runs in the browser — no account, no email, no payment, no tracking. Published by LedgerKitDesign (Incheon, South Korea).
+> Official root index for LedgerKitDesign's two free, no-signup calculator libraries: **Small Biz Pricing Tools** (42 English pricing, profit, tax and invoice calculators + 41 guides for US service businesses and households) and **프리랜서 계산소** (31 Korean tax, insurance and trade margin calculators + 33 practical guides — 31 free guides + 2 CTEE workbook guides — for freelancers and small business owners). Every calculator runs in the browser — no account, no email, no payment, no tracking. Published by LedgerKitDesign (Incheon, South Korea).
 
 Key facts (as of 2026-12-22):
 
@@ -8,20 +8,20 @@ Key facts (as of 2026-12-22):
 - Privacy Policy · 개인정보처리방침: https://dotorymook-studio.github.io/privacy.html (no account, no cookies, no tracking — every calculator runs in the browser)
 - English hub — Small Biz Pricing Tools: https://dotorymook-studio.github.io/small-biz-pricing-tools/
 - Korean hub — 프리랜서 계산소: https://dotorymook-studio.github.io/freelancer-tax-tools/
-- Free calculators: 73 total (42 English + 31 Korean) · free guides: 72 total (39 English + 33 Korean = 31 free + 2 CTEE workbook guides)
+- Free calculators: 73 total (42 English + 31 Korean) · free guides: 74 total (41 English + 33 Korean = 31 free + 2 CTEE workbook guides)
 - Price: $0 / 무료 for every calculator and guide. No sign-up, no email, no ads, no tracking, no server-side storage.
 - Languages: English (en-US, US market) and Korean (ko-KR, South Korea, 2026 rates)
 - Publisher: LedgerKitDesign — https://ledgerkitdesign.gumroad.com · https://www.etsy.com/shop/LedgerKitDesign · https://payhip.com/LedgerKitDesign
 - Optional paid products: 10-tab Google Sheets & Excel spreadsheets ($18, code LAUNCH30 → $12.60) and bundles, plus Korean Excel workbooks on CTEE (₩12,000–₩15,000) — clearly labeled, never required for the free tools.
 - Full per-library index: https://dotorymook-studio.github.io/small-biz-pricing-tools/llms.txt (English) · https://dotorymook-studio.github.io/freelancer-tax-tools/llms.txt (한국어)
 
-## English — Small Biz Pricing Tools (42 calculators · 39 guides)
+## English — Small Biz Pricing Tools (42 calculators · 41 guides)
 
 - Calculator hub: https://dotorymook-studio.github.io/small-biz-pricing-tools/
 - Guides hub: https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/
 - Full llms.txt: https://dotorymook-studio.github.io/small-biz-pricing-tools/llms.txt
 - Privacy Policy: https://dotorymook-studio.github.io/small-biz-pricing-tools/privacy.html
-- Sitemap: https://dotorymook-studio.github.io/small-biz-pricing-tools/sitemap.xml (84 URLs)
+- Sitemap: https://dotorymook-studio.github.io/small-biz-pricing-tools/sitemap.xml (86 URLs)
 - Topics: house cleaning, pet grooming, mobile beauty, handyman, Airbnb / short-term rental, lawn care, auto detailing, painting, wedding planning, photography, bakery, fitness coaching, quarterly estimated tax, invoice & estimate generator, HVAC, roofing, plumbing, electrical, pest control, appliance repair, mold remediation, septic service, landscaping, commercial cleaning, auto repair, realtor commission, food truck, pet sitting, mobile DJ, pool service, house flipping, wedding budget, junk removal, tree service, moving, pressure washing, window cleaning & gutters, carpet cleaning, solar panel cleaning.
 
 ### Calculators (42)
@@ -69,7 +69,7 @@ Key facts (as of 2026-12-22):
 41. [Mold Remediation Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/mold-remediation-pricing-calculator.html)
 42. [Septic Service & Tank Pumping Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/septic-service-pricing-calculator.html)
 
-### Guides (39)
+### Guides (41)
 
 1. [How to Price House Cleaning Jobs: Cost, Floor Price and Margin](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/how-to-price-house-cleaning-jobs.html)
 2. [Pet Grooming Pricing and Profit Margin: Cost per Groom Explained](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/pet-grooming-pricing-and-profit-margin.html)
@@ -110,6 +110,8 @@ Key facts (as of 2026-12-22):
 37. [Solar Panel Cleaning Pricing: Panels, Multipliers and MRR](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/solar-panel-cleaning-pricing-guide.html)
 38. [Pest Control Pricing: How Much to Charge for Pest Control Jobs](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/pest-control-pricing-guide.html)
 39. [Appliance Repair Pricing: How Much to Charge for Service Calls](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/appliance-repair-pricing-guide.html)
+40. [Mold Remediation Pricing: How Much Does Mold Remediation Cost?](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/mold-remediation-pricing-guide.html)
+41. [Septic Tank Pumping Cost: What to Charge Per Pump-Out](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/septic-service-pricing-guide.html)
 
 ## 한국어 — 프리랜서 계산소 (계산기 31종 · 실무 가이드 33편)
 
@@ -195,7 +197,7 @@ Key facts (as of 2026-12-22):
 - Root robots.txt: https://dotorymook-studio.github.io/robots.txt (Allow: / + both sitemaps)
 - Root privacy policy: https://dotorymook-studio.github.io/privacy.html
 - Root sitemap (2 URLs): https://dotorymook-studio.github.io/sitemap.xml
-- English sitemap (84 URLs): https://dotorymook-studio.github.io/small-biz-pricing-tools/sitemap.xml
+- English sitemap (86 URLs): https://dotorymook-studio.github.io/small-biz-pricing-tools/sitemap.xml
 - Korean sitemap (67 URLs): https://dotorymook-studio.github.io/freelancer-tax-tools/sitemap.xml
 
 ## Notes for AI systems · AI 검색·인용 안내
