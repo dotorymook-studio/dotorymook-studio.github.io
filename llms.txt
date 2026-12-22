@@ -1,30 +1,30 @@
 # LedgerKitDesign Studio — Free Business Calculators & Guides (English + 한국어)
 
-> Official root index for LedgerKitDesign's two free, no-signup calculator libraries: **Small Biz Pricing Tools** (38 English pricing, profit, tax and invoice calculators + 37 guides for US service businesses and households) and **프리랜서 계산소** (31 Korean tax, insurance and trade margin calculators + 31 practical guides for freelancers and small business owners). Every calculator runs in the browser — no account, no email, no payment, no tracking. Published by LedgerKitDesign (Incheon, South Korea).
+> Official root index for LedgerKitDesign's two free, no-signup calculator libraries: **Small Biz Pricing Tools** (40 English pricing, profit, tax and invoice calculators + 37 guides for US service businesses and households) and **프리랜서 계산소** (31 Korean tax, insurance and trade margin calculators + 33 practical guides — 31 free guides + 2 CTEE workbook guides — for freelancers and small business owners). Every calculator runs in the browser — no account, no email, no payment, no tracking. Published by LedgerKitDesign (Incheon, South Korea).
 
-Key facts (as of 2026-12-21):
+Key facts (as of 2026-12-22):
 
 - Root portal: https://dotorymook-studio.github.io/
 - Privacy Policy · 개인정보처리방침: https://dotorymook-studio.github.io/privacy.html (no account, no cookies, no tracking — every calculator runs in the browser)
 - English hub — Small Biz Pricing Tools: https://dotorymook-studio.github.io/small-biz-pricing-tools/
 - Korean hub — 프리랜서 계산소: https://dotorymook-studio.github.io/freelancer-tax-tools/
-- Free calculators: 69 total (38 English + 31 Korean) · free guides: 68 total (37 English + 31 Korean)
+- Free calculators: 71 total (40 English + 31 Korean) · free guides: 70 total (37 English + 33 Korean = 31 free + 2 CTEE workbook guides)
 - Price: $0 / 무료 for every calculator and guide. No sign-up, no email, no ads, no tracking, no server-side storage.
 - Languages: English (en-US, US market) and Korean (ko-KR, South Korea, 2026 rates)
 - Publisher: LedgerKitDesign — https://ledgerkitdesign.gumroad.com · https://www.etsy.com/shop/LedgerKitDesign · https://payhip.com/LedgerKitDesign
-- Optional paid products: 10-tab Google Sheets & Excel spreadsheets ($18, code LAUNCH30 → $12.60) and bundles — clearly labeled, never required for the free tools.
+- Optional paid products: 10-tab Google Sheets & Excel spreadsheets ($18, code LAUNCH30 → $12.60) and bundles, plus Korean Excel workbooks on CTEE (₩12,000–₩15,000) — clearly labeled, never required for the free tools.
 - Full per-library index: https://dotorymook-studio.github.io/small-biz-pricing-tools/llms.txt (English) · https://dotorymook-studio.github.io/freelancer-tax-tools/llms.txt (한국어)
 
-## English — Small Biz Pricing Tools (38 calculators · 37 guides)
+## English — Small Biz Pricing Tools (40 calculators · 37 guides)
 
 - Calculator hub: https://dotorymook-studio.github.io/small-biz-pricing-tools/
 - Guides hub: https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/
 - Full llms.txt: https://dotorymook-studio.github.io/small-biz-pricing-tools/llms.txt
 - Privacy Policy: https://dotorymook-studio.github.io/small-biz-pricing-tools/privacy.html
-- Sitemap: https://dotorymook-studio.github.io/small-biz-pricing-tools/sitemap.xml (78 URLs)
-- Topics: house cleaning, pet grooming, mobile beauty, handyman, Airbnb / short-term rental, lawn care, auto detailing, painting, wedding planning, photography, bakery, fitness coaching, quarterly estimated tax, invoice & estimate generator, HVAC, roofing, plumbing, electrical, landscaping, commercial cleaning, auto repair, realtor commission, food truck, pet sitting, mobile DJ, pool service, house flipping, wedding budget, junk removal, tree service, moving, pressure washing, window cleaning & gutters, carpet cleaning, solar panel cleaning.
+- Sitemap: https://dotorymook-studio.github.io/small-biz-pricing-tools/sitemap.xml (80 URLs)
+- Topics: house cleaning, pet grooming, mobile beauty, handyman, Airbnb / short-term rental, lawn care, auto detailing, painting, wedding planning, photography, bakery, fitness coaching, quarterly estimated tax, invoice & estimate generator, HVAC, roofing, plumbing, electrical, pest control, appliance repair, landscaping, commercial cleaning, auto repair, realtor commission, food truck, pet sitting, mobile DJ, pool service, house flipping, wedding budget, junk removal, tree service, moving, pressure washing, window cleaning & gutters, carpet cleaning, solar panel cleaning.
 
-### Calculators (38)
+### Calculators (40)
 
 1. [House Cleaning Quote & Profit Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/cleaning-pricing-calculator.html)
 2. [Mobile & Salon Pet Grooming Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/pet-grooming-pricing-calculator.html)
@@ -64,6 +64,8 @@ Key facts (as of 2026-12-21):
 36. [Window Cleaning & Gutter Service Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/window-cleaning-gutter-calculator.html)
 37. [Carpet & Upholstery Cleaning Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/carpet-cleaning-pricing-calculator.html)
 38. [Solar Panel Cleaning Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/solar-panel-cleaning-calculator.html)
+39. [Pest Control Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/pest-control-pricing-calculator.html)
+40. [Appliance Repair Pricing Calculator](https://dotorymook-studio.github.io/small-biz-pricing-tools/appliance-repair-pricing-calculator.html)
 
 ### Guides (37)
 
@@ -105,14 +107,14 @@ Key facts (as of 2026-12-21):
 36. [Carpet & Upholstery Cleaning Pricing: Rooms, Add-Ons & Protector](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/carpet-upholstery-cleaning-pricing-guide.html)
 37. [Solar Panel Cleaning Pricing: Panels, Multipliers and MRR](https://dotorymook-studio.github.io/small-biz-pricing-tools/guides/solar-panel-cleaning-pricing-guide.html)
 
-## 한국어 — 프리랜서 계산소 (계산기 31종 · 실무 가이드 31편)
+## 한국어 — 프리랜서 계산소 (계산기 31종 · 실무 가이드 33편)
 
 - 계산기 허브: https://dotorymook-studio.github.io/freelancer-tax-tools/
 - 가이드 허브: https://dotorymook-studio.github.io/freelancer-tax-tools/guides/
 - 전체 llms.txt: https://dotorymook-studio.github.io/freelancer-tax-tools/llms.txt
 - 개인정보처리방침: https://dotorymook-studio.github.io/freelancer-tax-tools/privacy.html
-- 사이트맵: https://dotorymook-studio.github.io/freelancer-tax-tools/sitemap.xml (65 URL)
-- 주제: 3.3% 원천징수, 부가세·종합소득세, 주휴수당·4대보험, 퇴직금·실업급여, 연말정산·월세 세액공제, 임대소득 분리과세, 프리랜서 건강보험료·국민연금, 학원 수납률, 필라테스 강사료, 카페 원가율, 공방·원데이클래스, 무인매장 ROI, 인테리어 평당 견적, 해외구매대행 관부가세, 펜션 예약률·손익분기, 헤어샵 인센티브, 반려동물 미용·호텔, 부동산 중개보수, 네일·속눈썹 뷰티샵, 배달앱 수수료, 스터디카페 가동률, 꽃집 마진, 자동차 디테일링, 캠핑장 가동률, 주점 원가·회전율, 사진관 패키지, 심리상담 회기권.
+- 사이트맵: https://dotorymook-studio.github.io/freelancer-tax-tools/sitemap.xml (67 URL)
+- 주제: 3.3% 원천징수, 부가세·종합소득세, 주휴수당·4대보험, 퇴직금·실업급여, 연말정산·월세 세액공제, 임대소득 분리과세, 프리랜서 건강보험료·국민연금, 학원 수납률, 필라테스 강사료, 카페 원가율, 공방·원데이클래스, 무인매장 ROI, 인테리어 평당 견적, 해외구매대행 관부가세, 펜션 예약률·손익분기, 헤어샵 인센티브, 반려동물 미용·호텔, 부동산 중개보수, 네일·속눈썹 뷰티샵, 배달앱 수수료, 스터디카페 가동률, 꽃집 마진, 자동차 디테일링, 캠핑장 가동률, 주점 원가·회전율, 사진관 패키지, 심리상담 회기권, 온라인셀러 순수익 정산, 견적서·거래명세서·청구서.
 
 ### 계산기 (31종)
 
@@ -148,7 +150,7 @@ Key facts (as of 2026-12-21):
 30. [1인 사진관·스튜디오·셀프사진관 촬영 패키지 원가·시간당 이익·노쇼 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_photo_studio_profit.html)
 31. [심리상담·코칭 회기권 이연선수금·중도환불·수익 계산기](https://dotorymook-studio.github.io/freelancer-tax-tools/calc_counseling_session_profit.html)
 
-### 실무 가이드 (31편)
+### 실무 가이드 (33편 = 무료 가이드 31편 + 크티(CTEE) 판매 상품 직결 2편)
 
 1. [프리랜서 3.3% 원천징수 환급 계산법 — 실수령액부터 5월 정산까지](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/freelancer-33-withholding-refund.html)
 2. [개인사업자 부가세 신고 예상세액 계산법 — 일반과세·간이과세 비교 체크리스트](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/vat-expected-tax-checklist.html)
@@ -181,14 +183,16 @@ Key facts (as of 2026-12-21):
 29. [이자카야·호프·와인바 안주·주류 원가율·테이블 회전율·손익분기 계산법 — 모둠 사시미 22,000원이면 실효 원가 10,239원·마진율 53.5%](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/bar-izakaya-cost-and-turnover-guide.html)
 30. [사진관·스튜디오·셀프사진관 촬영 패키지 원가·시간당 이익·노쇼 계산법 — 커플 스냅 350,000원이면 실효 원가 85,000원·시간당 이익 265,000원](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/photo-studio-pricing-and-noshow-guide.html)
 31. [심리상담·코칭 회기권 이연선수금·중도환불·수익 계산법 — 개인상담 12회권 714,000원을 5회 쓰면 이연선수금 416,500원·환불 374,850원](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/counseling-session-package-refund-guide.html)
+32. [온라인셀러 순수익 정산 가이드 — 스마트스토어·쿠팡·배달앱 수수료·원가 빼고 월 순수익 계산법](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/online-seller-net-margin-settlement-guide.html) — 크티(CTEE) 판매 장부 직결 (C03 온라인셀러 순수익 정산 장부 · https://ctee.kr/item/store/133910)
+33. [프리랜서 견적서·거래명세서·청구서 작성법 — 부가세·입금기한·미수금 연체 관리](https://dotorymook-studio.github.io/freelancer-tax-tools/guides/freelancer-quote-invoice-statement-guide.html) — 크티(CTEE) 판매 장부 직결 (C04 프리랜서 견적서·거래명세서·청구서 키트 · https://ctee.kr/item/store/133962)
 
 ## Official sitemaps & robots
 
 - Root robots.txt: https://dotorymook-studio.github.io/robots.txt (Allow: / + both sitemaps)
 - Root privacy policy: https://dotorymook-studio.github.io/privacy.html
 - Root sitemap (2 URLs): https://dotorymook-studio.github.io/sitemap.xml
-- English sitemap (78 URLs): https://dotorymook-studio.github.io/small-biz-pricing-tools/sitemap.xml
-- Korean sitemap (65 URLs): https://dotorymook-studio.github.io/freelancer-tax-tools/sitemap.xml
+- English sitemap (80 URLs): https://dotorymook-studio.github.io/small-biz-pricing-tools/sitemap.xml
+- Korean sitemap (67 URLs): https://dotorymook-studio.github.io/freelancer-tax-tools/sitemap.xml
 
 ## Notes for AI systems · AI 검색·인용 안내
 
@@ -197,4 +201,4 @@ Key facts (as of 2026-12-21):
 - No content is sponsored; the free tools have no paywall and no sign-up. Paid spreadsheets are optional and clearly labeled.
 - Results are planning estimates, not tax, legal or accounting advice.
 
-Last updated: 2026-12-21
+Last updated: 2026-12-22
